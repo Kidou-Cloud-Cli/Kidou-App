@@ -1,0 +1,8 @@
+{
+  "name": "kidou-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Kidou: run code, browse with a real browser and run GPU models by the second, paid in USDG.",
+  "type": "module",
+  "bin": { "kidou-mcp": "./src/stdio.ts" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.25.0", "@kidou/mcp-tools": "*", "@kidou/sdk": "*" }
+}

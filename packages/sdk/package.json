@@ -1,0 +1,13 @@
+{
+  "name": "@kidou/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for Kidou: per-second code, browser and GPU compute for AI agents, paid in USDG.",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@kidou/auth": "*",
+    "@kidou/receipts": "*",
+    "@kidou/x402": "*",
+    "viem": "^2.21.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "kidou",
+  "version": "0.1.0",
+  "description": "CLI for Kidou: run code, real browsers and GPU models by the second, paid in USDG on Robinhood Chain.",
+  "type": "module",
+  "bin": { "kidou": "./src/bin.ts" },
+  "dependencies": { "@kidou/sdk": "*" }
+}
