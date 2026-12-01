@@ -160,6 +160,19 @@ Everything that touches your key is in this repository, so you can check it befo
 
 Found a problem? Open an issue, or for anything sensitive contact us through [kidou.cloud](https://kidou.cloud) instead of a public issue.
 
+## Verify it yourself
+
+You don't have to take our word for it. Every number below comes from public endpoints on the live node.
+
+| Check | How |
+|---|---|
+| Node identity, payments, GPU | [`GET /v1/node`](https://kidou.cloud/v1/node): `gpu` is `true` only when at least one GPU model has a live endpoint. |
+| Public ledger | [`GET /v1/stats`](https://kidou.cloud/v1/stats): sessions, seconds, USDG paid, recent receipts. |
+| A real run | [`GET /v1/receipts/0xe5bf…eb70`](https://kidou.cloud/v1/receipts/0xe5bf53611c23574e3791b268bb3cc4d8d530a04429aca8192fef21a2d9faeb70): Python 3.12 in a sandbox, 1 s, 0.0003 USDG, signed by the node. |
+| Run one yourself | `npx kidou run --python -- python3 -c "print(6*7)"` (a new wallet gets the free trial). |
+
+The `node` address (`0x26F5…5E4d`) is the node's **signing key** for EIP-712 receipts, an ordinary account, not a contract, so it has no bytecode by design. Verify a receipt's signature with `verifyReceipt` from `@kidou/sdk` or any EIP-712 library.
+
 ## Repository
 
 ```
